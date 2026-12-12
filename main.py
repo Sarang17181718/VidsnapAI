@@ -47,11 +47,13 @@
 
 #     return render_template("create.html", myid=myid)
 
+
+
+# @app.route("/gallery")
+# def gallery():
+#     return render_template("gallery.html")
+
+# app.run(debug=True)
+
 def multiply(a, b):
     return a * b
-
-@app.route("/gallery")
-def gallery():
-    return render_template("gallery.html")
-
-app.run(debug=True)
